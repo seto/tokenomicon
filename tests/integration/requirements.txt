@@ -1,5 +1,5 @@
-anthropic>=2.13.0,<3.0
-google-genai~=3.6
-mistralai~=3.8
-openai>=3.58.0,<4.0
+anthropic>=2.25.0,<3.0
+google-genai~=3.12
+mistralai~=3.14
+openai>=3.76.1,<4.0
 python-dotenv~=1.2
