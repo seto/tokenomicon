@@ -1,4 +1,4 @@
-black~=26.10
+black~=26.12
 build~=1.6
 invoke~=3.0
 isort>=9.0.2,<10
